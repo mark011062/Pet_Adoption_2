@@ -1,4 +1,4 @@
-# Pet Adoption Warehouse (Project 1: CSV → Clean → Warehouse)
+# Pet Adoption Warehouse (Project 2: CSV → Clean → Warehouse)
 
 ## Overview
 
