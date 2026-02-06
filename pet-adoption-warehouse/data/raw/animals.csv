@@ -1,0 +1,201 @@
+animal_id,name,species,breed,sex,age_years,intake_date,outcome_date,outcome_type,shelter_name
+A00001,Animal_1,dog,,F,3.6,2023-02-25T00:00:00,2023-04-15T00:00:00,euthanized,East Side Rescue
+A00002,Animal_2,other,,Unknown,0.6,2023-11-15T00:00:00,2023-12-16T00:00:00,adopted,Riverfront Animal Care
+A00003,Animal_3,dog,Mutt,M,8.1,2023-05-03T00:00:00,2023-05-03T00:00:00,euthanized,Downtown Shelter
+A00004,Animal_4,dog,Mutt,Unknown,12.4,2023-03-09T00:00:00,2023-05-17T00:00:00,euthanized,Downtown Shelter
+A00005,Animal_5,dog,Pit Mix,Unknown,11.0,2023-11-22T00:00:00,2024-01-28T00:00:00,transferred,Riverfront Animal Care
+A00006,Animal_6,ferret,Albino,M,12.3,2023-05-06T00:00:00,2023-07-23T00:00:00,adopted,Riverfront Animal Care
+A00007,Animal_7,CAT,Domestic Shorthair,F,6.3,2023-10-27T00:00:00,2023-12-09T00:00:00,returned,West Side Humane
+A00008,Animal_8,dog,Mutt,M,0.4,2023-12-13T00:00:00,2023-12-14T00:00:00,returned,West Side Humane
+A00009,Animal_9,rabbit,Rex,F,14.7,2023-01-17T00:00:00,2023-02-17T00:00:00,transferred,Downtown Shelter
+A00010,Animal_10,PARROT,Budgie,F,10.5,2023-03-17T00:00:00,2023-05-28T00:00:00,adopted,Downtown Shelter
+A00011,Animal_11,guinea pig,Abyssinian,F,0.2,2023-12-07T00:00:00,2023-12-16T00:00:00,transferred,Riverfront Animal Care
+A00012,Animal_12,guinea pig,Peruvian,Unknown,7.8,2023-05-07T00:00:00,2023-06-01T00:00:00,euthanized,Riverfront Animal Care
+A00013,Animal_13,dog,German Shepherd,M,7.6,2023-05-25T00:00:00,2023-07-18T00:00:00,returned,West Side Humane
+A00014,Animal_14,dog,Chihuahua,M,9.0,2023-07-01T00:00:00,2023-08-21T00:00:00,transferred,West Side Humane
+A00015,Animal_15,cat,Calico,Unknown,3.9,2023-08-12T00:00:00,2023-10-17T00:00:00,euthanized,Downtown Shelter
+A00016,Animal_16,dog,Shih Tzu,F,1.9,2023-06-06T00:00:00,,,West Side Humane
+A00017,Animal_17,cat,Mixed,Unknown,11.7,2023-07-01T00:00:00,2023-08-05T00:00:00,transferred,Riverfront Animal Care
+A00018,Animal_18,guinea pig,Abyssinian,M,9.7,2023-01-05T00:00:00,2023-03-14T00:00:00,transferred,East Side Rescue
+A00019,Animal_19,rabbit,Lionhead,M,10.3,2023-07-11T00:00:00,,,West Side Humane
+A00020,Animal_20,dog,Chihuahua,M,13.8,2023-09-06T00:00:00,,,Downtown Shelter
+A00021,Animal_21,dog,Chihuahua,M,7.9,2023-07-01T00:00:00,,,Riverfront Animal Care
+A00022,Animal_22,dog,Husky Mix,F,1.8,2023-06-25T00:00:00,,,West Side Humane
+A00023,Animal_23,CAT,Domestic Longhair,M,6.4,2023-06-03T00:00:00,2023-06-16T00:00:00,adopted,Riverfront Animal Care
+A00024,Animal_24,DOG,Mutt,Unknown,11.7,2023-11-13T00:00:00,2024-01-07T00:00:00,adopted,West Side Humane
+A00025,,cat,Siamese,Unknown,1.5,2023-08-15T00:00:00,,,Downtown Shelter
+A00026,Animal_26,dog,Mutt,F,9.6,2023-08-26T00:00:00,2023-10-29T00:00:00,adopted,West Side Humane
+A00027,Animal_27,ferret,Mixed,Unknown,4.0,2023-05-30T00:00:00,,,West Side Humane
+A00028,Animal_28,RABBIT,Mixed,F,8.0,2023-05-16T00:00:00,2023-05-22T00:00:00,euthanized,Downtown Shelter
+A00029,Animal_29,rabbit,Lionhead,M,11.1,2023-09-03T00:00:00,2023-09-14T00:00:00,returned,Riverfront Animal Care
+A00030,Animal_30,cat,Domestic Shorthair,M,3.5,2023-06-27T00:00:00,,,West Side Humane
+A00031,Animal_31,RABBIT,Lionhead,F,2.3,2023-01-23T00:00:00,2023-04-10T00:00:00,adopted,Riverfront Animal Care
+A00032,Animal_32,dog,Yorkshire Terrier,M,12.4,2023-05-13T00:00:00,2023-07-22T00:00:00,returned,Downtown Shelter
+A00033,Animal_33,cat,Calico,Unknown,11.2,2023-01-02T00:00:00,2023-01-16T00:00:00,returned,West Side Humane
+A00034,Animal_34,cat,,F,11.8,2023-05-29T00:00:00,2023-06-15T00:00:00,returned,East Side Rescue
+A00035,Animal_35,dog,Mixed Breed,M,9.6,2023-12-31T00:00:00,,,West Side Humane
+A00036,Animal_36,ferret,Mixed,M,15.0,2023-03-06T00:00:00,2023-05-05T00:00:00,returned,Riverfront Animal Care
+A00037,,other,Unknown,Unknown,10.9,2023-10-13T00:00:00,2024-01-03T00:00:00,returned,East Side Rescue
+A00038,Animal_38,guinea pig,American,M,6.4,2023-08-24T00:00:00,2023-10-01T00:00:00,adopted,Downtown Shelter
+A00039,Animal_39,parrot,Macaw,F,0.1,2023-01-24T00:00:00,2023-02-01T00:00:00,adopted,East Side Rescue
+A00040,Animal_40,cat,Mixed,Unknown,2.4,2023-01-29T00:00:00,2023-03-27T00:00:00,adopted,East Side Rescue
+A00041,Animal_41,dog,American Pit Bull Terrier,M,11.0,2023-04-26T00:00:00,2023-05-15T00:00:00,adopted,Downtown Shelter
+A00042,Animal_42,DOG,Pit Mix,Unknown,0.4,2023-01-02T00:00:00,2023-02-02T00:00:00,returned,Downtown Shelter
+A00043,Animal_43,rabbit,,Unknown,6.1,2023-01-27T00:00:00,,,East Side Rescue
+A00044,Animal_44,dog,Pit Mix,Unknown,9.4,2023-05-08T00:00:00,2023-07-30T00:00:00,transferred,Riverfront Animal Care
+A00045,Animal_45,cat,,Unknown,7.8,2023-11-06T00:00:00,2023-11-26T00:00:00,transferred,Downtown Shelter
+A00046,Animal_46,parrot,Budgie,Unknown,13.5,2023-05-24T00:00:00,2023-07-10T00:00:00,transferred,Riverfront Animal Care
+A00047,Animal_47,cat,Domestic Shorthair,F,8.8,2023-08-19T00:00:00,,,Riverfront Animal Care
+A00048,Animal_48,cat,Tuxedo,M,5.3,2023-10-23T00:00:00,,,Riverfront Animal Care
+A00049,Animal_49,CAT,Bengal,Unknown,14.4,2023-09-13T00:00:00,2023-11-26T00:00:00,transferred,West Side Humane
+A00050,,cat,Domestic Shorthair,F,7.2,2023-02-25T00:00:00,2023-03-22T00:00:00,adopted,Riverfront Animal Care
+A00051,,DOG,Shepherd Mix,Unknown,12.6,2023-09-24T00:00:00,2023-09-25T00:00:00,adopted,West Side Humane
+A00052,Animal_52,CAT,Bengal,Unknown,0.6,2023-02-14T00:00:00,2023-02-15T00:00:00,euthanized,East Side Rescue
+A00053,Animal_53,CAT,Domestic Shorthair,F,3.8,2023-11-22T00:00:00,2024-02-09T00:00:00,returned,West Side Humane
+A00054,Animal_54,DOG,Poodle,Unknown,5.6,2023-07-09T00:00:00,2023-09-19T00:00:00,transferred,West Side Humane
+A00055,Animal_55,guinea pig,American,F,0.1,2023-12-08T00:00:00,2024-02-26T00:00:00,returned,West Side Humane
+A00056,Animal_56,parrot,,M,12.7,2023-06-05T00:00:00,2023-06-23T00:00:00,euthanized,East Side Rescue
+A00057,Animal_57,dog,,M,3.8,2023-01-07T00:00:00,2023-02-01T00:00:00,adopted,Downtown Shelter
+A00058,Animal_58,other,Mixed,Unknown,2.4,2023-04-08T00:00:00,2023-04-08T00:00:00,adopted,Riverfront Animal Care
+A00059,Animal_59,dog,,F,13.1,2023-11-08T00:00:00,2024-02-03T00:00:00,euthanized,East Side Rescue
+A00060,Animal_60,GUINEA PIG,American,Unknown,13.1,2023-08-13T00:00:00,2023-10-13T00:00:00,adopted,Riverfront Animal Care
+A00061,Animal_61,cat,Tabby,M,15.0,2023-04-13T00:00:00,2023-05-16T00:00:00,euthanized,Downtown Shelter
+A00062,Animal_62,cat,,Unknown,3.5,2023-12-28T00:00:00,2024-01-07T00:00:00,adopted,Riverfront Animal Care
+A00063,Animal_63,cat,Tabby,M,13.4,2023-12-09T00:00:00,2024-01-18T00:00:00,euthanized,West Side Humane
+A00064,Animal_64,dog,Mutt,F,8.0,2023-10-06T00:00:00,2023-12-09T00:00:00,returned,East Side Rescue
+A00065,Animal_65,dog,Mixed Breed,M,14.4,2023-10-16T00:00:00,2023-10-16T00:00:00,euthanized,East Side Rescue
+A00066,Animal_66,guinea pig,Peruvian,M,9.3,2023-11-06T00:00:00,2023-11-15T00:00:00,euthanized,Downtown Shelter
+A00067,Animal_67,cat,Bengal,M,9.3,2023-05-03T00:00:00,2023-06-30T00:00:00,transferred,West Side Humane
+A00068,Animal_68,cat,,Unknown,7.7,2023-05-10T00:00:00,2023-08-01T00:00:00,returned,Downtown Shelter
+A00069,Animal_69,cat,Domestic Shorthair,M,12.7,2023-12-13T00:00:00,2024-02-13T00:00:00,returned,Riverfront Animal Care
+A00070,Animal_70,ferret,Sable,F,8.0,2023-09-09T00:00:00,,,East Side Rescue
+A00071,Animal_71,cat,Domestic Mediumhair,F,2.3,2023-12-12T00:00:00,2024-02-29T00:00:00,returned,Riverfront Animal Care
+A00072,Animal_72,cat,Tabby,M,4.7,2023-06-19T00:00:00,2023-08-06T00:00:00,euthanized,Downtown Shelter
+A00073,Animal_73,cat,Calico,M,11.2,2023-07-20T00:00:00,2023-08-01T00:00:00,transferred,Riverfront Animal Care
+A00074,Animal_74,ferret,Mixed,M,7.4,2023-02-17T00:00:00,2023-04-08T00:00:00,returned,Riverfront Animal Care
+A00075,Animal_75,cat,Tuxedo,Unknown,8.2,2023-09-06T00:00:00,,,West Side Humane
+A00076,,dog,Husky Mix,M,2.9,2023-07-05T00:00:00,,,Riverfront Animal Care
+A00077,,other,Unknown,Unknown,7.1,2023-10-26T00:00:00,2024-01-22T00:00:00,transferred,Downtown Shelter
+A00078,Animal_78,CAT,Calico,Unknown,12.7,2023-12-04T00:00:00,2024-02-23T00:00:00,returned,Riverfront Animal Care
+A00079,Animal_79,DOG,Boxer,M,10.6,2023-02-02T00:00:00,,,East Side Rescue
+A00080,Animal_80,cat,Calico,M,4.5,2023-02-15T00:00:00,2023-03-17T00:00:00,euthanized,East Side Rescue
+A00081,Animal_81,dog,,Unknown,0.2,2023-03-24T00:00:00,2023-05-31T00:00:00,transferred,East Side Rescue
+A00082,Animal_82,DOG,Chihuahua,F,8.7,2023-10-25T00:00:00,2023-11-04T00:00:00,returned,Riverfront Animal Care
+A00083,Animal_83,cat,Domestic Mediumhair,M,8.2,2023-12-10T00:00:00,,,Riverfront Animal Care
+A00084,Animal_84,cat,Calico,Unknown,12.1,2023-12-09T00:00:00,2023-12-16T00:00:00,adopted,Downtown Shelter
+A00085,Animal_85,cat,Domestic Mediumhair,F,12.7,2023-08-12T00:00:00,,,Downtown Shelter
+A00086,Animal_86,dog,,F,1.7,2023-05-25T00:00:00,,,East Side Rescue
+A00087,Animal_87,cat,Domestic Shorthair,Unknown,12.2,2023-11-26T00:00:00,,,East Side Rescue
+A00088,Animal_88,rabbit,Lop,F,13.6,2023-03-09T00:00:00,2023-05-07T00:00:00,returned,East Side Rescue
+A00089,Animal_89,dog,,M,6.4,2023-02-19T00:00:00,2023-03-21T00:00:00,euthanized,West Side Humane
+A00090,Animal_90,CAT,,Unknown,5.6,2023-03-18T00:00:00,2023-06-02T00:00:00,transferred,West Side Humane
+A00091,Animal_91,DOG,,M,4.4,2023-09-08T00:00:00,2023-09-08T00:00:00,transferred,Downtown Shelter
+A00092,Animal_92,guinea pig,Peruvian,Unknown,9.7,2023-05-21T00:00:00,2023-07-06T00:00:00,transferred,Riverfront Animal Care
+A00093,Animal_93,cat,Domestic Mediumhair,Unknown,2.0,2023-10-12T00:00:00,2023-11-21T00:00:00,adopted,Riverfront Animal Care
+A00094,Animal_94,ferret,Standard,F,6.2,2023-01-19T00:00:00,2023-03-16T00:00:00,returned,Riverfront Animal Care
+A00095,Animal_95,dog,Mixed Breed,F,13.1,2023-08-10T00:00:00,2023-09-18T00:00:00,adopted,Downtown Shelter
+A00096,Animal_96,rabbit,Lionhead,F,8.1,2023-08-25T00:00:00,2023-11-07T00:00:00,euthanized,East Side Rescue
+A00097,Animal_97,cat,Domestic Shorthair,Unknown,9.5,2023-02-12T00:00:00,2023-02-27T00:00:00,adopted,Downtown Shelter
+A00098,Animal_98,parrot,Macaw,Unknown,11.4,2023-07-29T00:00:00,2023-08-23T00:00:00,returned,West Side Humane
+A00099,,dog,Pit Mix,M,7.1,2023-05-06T00:00:00,2023-07-14T00:00:00,euthanized,Riverfront Animal Care
+A00100,Animal_100,cat,Calico,M,9.4,2023-01-22T00:00:00,,,Riverfront Animal Care
+A00101,Animal_101,DOG,Mixed Breed,Unknown,8.9,2023-11-30T00:00:00,2024-01-22T00:00:00,returned,Downtown Shelter
+A00102,Animal_102,parrot,Budgie,M,14.3,2023-07-26T00:00:00,2023-08-10T00:00:00,returned,Downtown Shelter
+A00103,Animal_103,cat,Bengal,M,13.5,2023-04-28T00:00:00,2023-06-12T00:00:00,returned,West Side Humane
+A00104,Animal_104,guinea pig,Mixed,Unknown,13.5,2023-02-09T00:00:00,,,Downtown Shelter
+A00105,,dog,Yorkshire Terrier,Unknown,9.4,2023-03-24T00:00:00,2023-05-24T00:00:00,adopted,West Side Humane
+A00106,Animal_106,guinea pig,Mixed,F,11.4,2023-03-03T00:00:00,2023-04-18T00:00:00,euthanized,Downtown Shelter
+A00107,Animal_107,rabbit,Lionhead,Unknown,5.2,2023-06-03T00:00:00,2023-07-27T00:00:00,returned,Riverfront Animal Care
+A00108,Animal_108,dog,Cane Corso,F,2.7,2023-01-07T00:00:00,2023-03-26T00:00:00,returned,Riverfront Animal Care
+A00109,Animal_109,cat,Siamese,Unknown,13.5,2023-06-11T00:00:00,2023-07-08T00:00:00,returned,West Side Humane
+A00110,Animal_110,ferret,,Unknown,12.3,2023-03-27T00:00:00,2023-04-19T00:00:00,returned,Downtown Shelter
+A00111,Animal_111,dog,German Shepherd,Unknown,0.8,2023-09-17T00:00:00,2023-10-01T00:00:00,transferred,East Side Rescue
+A00112,Animal_112,rabbit,Lionhead,Unknown,0.1,2023-09-06T00:00:00,2023-11-16T00:00:00,adopted,East Side Rescue
+A00113,Animal_113,CAT,,M,4.6,2023-11-14T00:00:00,2024-02-01T00:00:00,adopted,East Side Rescue
+A00114,Animal_114,dog,,F,9.4,2023-09-19T00:00:00,2023-12-07T00:00:00,adopted,West Side Humane
+A00115,Animal_115,rabbit,Rex,M,4.3,2023-10-10T00:00:00,2023-10-20T00:00:00,adopted,Downtown Shelter
+A00116,Animal_116,parrot,Budgie,Unknown,1.2,2023-09-25T00:00:00,2023-09-28T00:00:00,euthanized,Riverfront Animal Care
+A00117,Animal_117,parrot,Mixed,Unknown,10.4,2023-04-06T00:00:00,2023-05-04T00:00:00,transferred,East Side Rescue
+A00118,Animal_118,other,Mixed,Unknown,13.2,2023-09-03T00:00:00,2023-11-09T00:00:00,euthanized,Riverfront Animal Care
+A00119,Animal_119,cat,Siamese,Unknown,7.1,2023-04-05T00:00:00,2023-05-31T00:00:00,adopted,East Side Rescue
+A00120,Animal_120,dog,Husky Mix,M,4.9,2023-12-17T00:00:00,2024-01-09T00:00:00,transferred,East Side Rescue
+A00121,Animal_121,dog,Pit Mix,M,4.6,2023-12-28T00:00:00,2024-01-26T00:00:00,returned,West Side Humane
+A00122,Animal_122,RABBIT,Rex,Unknown,2.3,2023-02-01T00:00:00,2023-04-25T00:00:00,transferred,Downtown Shelter
+A00123,Animal_123,CAT,Domestic Shorthair,F,3.3,2023-04-26T00:00:00,2023-07-15T00:00:00,adopted,East Side Rescue
+A00124,Animal_124,ferret,Mixed,Unknown,12.2,2023-07-12T00:00:00,2023-08-31T00:00:00,euthanized,West Side Humane
+A00125,Animal_125,cat,,M,6.8,2023-04-11T00:00:00,2023-04-23T00:00:00,returned,Riverfront Animal Care
+A00126,Animal_126,cat,,M,6.8,2023-10-22T00:00:00,2023-12-02T00:00:00,euthanized,Downtown Shelter
+A00127,Animal_127,CAT,Calico,Unknown,5.8,2023-02-05T00:00:00,2023-02-15T00:00:00,adopted,Downtown Shelter
+A00128,Animal_128,ferret,Standard,M,12.2,2023-09-06T00:00:00,2023-10-10T00:00:00,transferred,Downtown Shelter
+A00129,Animal_129,cat,Siamese,M,14.2,2023-05-05T00:00:00,2023-05-19T00:00:00,returned,West Side Humane
+A00130,Animal_130,cat,Domestic Mediumhair,M,12.2,2023-11-21T00:00:00,2023-12-20T00:00:00,returned,Riverfront Animal Care
+A00131,Animal_131,dog,Pit Mix,F,6.8,2023-10-18T00:00:00,,,Downtown Shelter
+A00132,Animal_132,PARROT,Cockatiel,F,5.0,2023-06-22T00:00:00,2023-06-22T00:00:00,adopted,East Side Rescue
+A00133,Animal_133,GUINEA PIG,,F,6.7,2023-01-07T00:00:00,2023-04-01T00:00:00,adopted,West Side Humane
+A00134,,CAT,Domestic Mediumhair,F,6.8,2023-11-29T00:00:00,,,West Side Humane
+A00135,Animal_135,guinea pig,Abyssinian,Unknown,6.6,2023-01-28T00:00:00,2023-04-14T00:00:00,euthanized,Riverfront Animal Care
+A00136,Animal_136,cat,Calico,M,1.2,2023-06-23T00:00:00,2023-09-09T00:00:00,euthanized,Downtown Shelter
+A00137,Animal_137,rabbit,Lionhead,Unknown,7.9,2023-03-03T00:00:00,2023-05-28T00:00:00,returned,West Side Humane
+A00138,Animal_138,dog,Mutt,Unknown,0.9,2023-09-05T00:00:00,2023-09-27T00:00:00,transferred,Downtown Shelter
+A00139,Animal_139,cat,Maine Coon,Unknown,14.7,2023-05-12T00:00:00,2023-08-07T00:00:00,adopted,Downtown Shelter
+A00140,Animal_140,dog,Pit Mix,F,13.2,2023-08-19T00:00:00,2023-09-11T00:00:00,euthanized,Riverfront Animal Care
+A00141,Animal_141,cat,Maine Coon,F,13.4,2023-10-07T00:00:00,2023-12-13T00:00:00,adopted,Riverfront Animal Care
+A00142,Animal_142,dog,Mixed Breed,Unknown,4.6,2023-08-09T00:00:00,2023-08-29T00:00:00,euthanized,East Side Rescue
+A00143,Animal_143,cat,Calico,M,8.2,2023-07-23T00:00:00,2023-08-26T00:00:00,transferred,West Side Humane
+A00144,Animal_144,rabbit,Rex,F,12.7,2023-07-10T00:00:00,,,Riverfront Animal Care
+A00145,Animal_145,dog,Pit Mix,Unknown,2.8,2023-05-26T00:00:00,,,East Side Rescue
+A00146,Animal_146,parrot,Mixed,M,4.2,2023-10-03T00:00:00,2023-10-16T00:00:00,returned,East Side Rescue
+A00147,Animal_147,other,,F,11.0,2023-05-24T00:00:00,2023-06-30T00:00:00,returned,West Side Humane
+A00148,,DOG,Labrador Retriever,M,4.7,2023-08-06T00:00:00,2023-09-27T00:00:00,transferred,East Side Rescue
+A00149,Animal_149,DOG,Mixed Breed,M,8.8,2023-12-13T00:00:00,2024-03-11T00:00:00,returned,West Side Humane
+A00150,,guinea pig,Abyssinian,Unknown,4.9,2023-02-19T00:00:00,2023-04-18T00:00:00,euthanized,West Side Humane
+A00151,Animal_151,OTHER,,F,8.6,2023-06-30T00:00:00,2023-08-02T00:00:00,euthanized,Downtown Shelter
+A00152,Animal_152,CAT,,Unknown,1.3,2023-12-04T00:00:00,,,West Side Humane
+A00153,Animal_153,CAT,,Unknown,10.6,2023-01-10T00:00:00,,,East Side Rescue
+A00154,Animal_154,RABBIT,Rex,Unknown,10.9,2023-09-14T00:00:00,,,East Side Rescue
+A00155,Animal_155,ferret,Standard,M,8.3,2023-08-14T00:00:00,2023-11-09T00:00:00,returned,West Side Humane
+A00156,Animal_156,OTHER,Unknown,F,12.7,2023-09-09T00:00:00,2023-11-03T00:00:00,adopted,Downtown Shelter
+A00157,Animal_157,cat,Mixed,M,13.3,2023-09-06T00:00:00,2023-09-30T00:00:00,euthanized,East Side Rescue
+A00158,Animal_158,dog,Boxer,F,3.7,2023-01-28T00:00:00,2023-02-08T00:00:00,adopted,Downtown Shelter
+A00159,Animal_159,cat,Siamese,Unknown,4.9,2023-05-23T00:00:00,2023-06-16T00:00:00,returned,Downtown Shelter
+A00160,Animal_160,other,Mixed,Unknown,13.5,2023-03-29T00:00:00,2023-04-25T00:00:00,returned,West Side Humane
+A00161,Animal_161,parrot,Macaw,F,10.4,2023-11-11T00:00:00,2024-01-04T00:00:00,returned,Riverfront Animal Care
+A00162,Animal_162,ferret,,Unknown,6.4,2023-06-11T00:00:00,2023-08-28T00:00:00,transferred,Riverfront Animal Care
+A00163,Animal_163,ferret,Sable,F,6.3,2023-02-20T00:00:00,2023-03-20T00:00:00,transferred,West Side Humane
+A00164,Animal_164,cat,Siamese,M,9.9,2023-02-04T00:00:00,2023-02-16T00:00:00,euthanized,West Side Humane
+A00165,Animal_165,dog,,F,2.4,2023-11-05T00:00:00,2023-11-15T00:00:00,transferred,East Side Rescue
+A00166,Animal_166,guinea pig,Peruvian,Unknown,10.4,2023-02-09T00:00:00,2023-03-01T00:00:00,transferred,Riverfront Animal Care
+A00167,Animal_167,cat,Tuxedo,F,4.3,2023-11-05T00:00:00,,,West Side Humane
+A00168,Animal_168,parrot,Mixed,F,14.0,2023-08-13T00:00:00,2023-10-17T00:00:00,euthanized,West Side Humane
+A00169,Animal_169,ferret,Sable,M,6.5,2023-01-04T00:00:00,2023-03-12T00:00:00,adopted,West Side Humane
+A00170,Animal_170,dog,Shepherd Mix,F,9.7,2023-07-23T00:00:00,2023-07-23T00:00:00,euthanized,Downtown Shelter
+A00171,Animal_171,CAT,Siamese,F,7.3,2023-02-28T00:00:00,2023-03-26T00:00:00,returned,West Side Humane
+A00172,Animal_172,dog,Mutt,F,5.1,2023-08-25T00:00:00,2023-09-24T00:00:00,returned,East Side Rescue
+A00173,Animal_173,ferret,Albino,M,7.5,2023-09-26T00:00:00,2023-11-09T00:00:00,euthanized,East Side Rescue
+A00174,Animal_174,dog,Mutt,F,7.3,2023-11-01T00:00:00,2024-01-01T00:00:00,euthanized,Downtown Shelter
+A00175,Animal_175,cat,Domestic Shorthair,F,2.0,2023-12-07T00:00:00,2023-12-12T00:00:00,adopted,West Side Humane
+A00176,Animal_176,other,Mixed,F,0.2,2023-07-31T00:00:00,2023-08-11T00:00:00,transferred,West Side Humane
+A00177,Animal_177,dog,,F,6.8,2023-04-06T00:00:00,,,Downtown Shelter
+A00178,Animal_178,CAT,Mixed,Unknown,3.9,2023-04-16T00:00:00,2023-06-09T00:00:00,transferred,Riverfront Animal Care
+A00179,Animal_179,cat,Maine Coon,F,1.0,2023-02-27T00:00:00,2023-04-18T00:00:00,transferred,West Side Humane
+A00180,Animal_180,cat,,Unknown,0.1,2023-12-27T00:00:00,2024-01-26T00:00:00,adopted,Riverfront Animal Care
+A00181,Animal_181,dog,Mutt,Unknown,0.9,2023-09-04T00:00:00,,,East Side Rescue
+A00182,Animal_182,rabbit,Mixed,M,5.9,2023-11-29T00:00:00,,,East Side Rescue
+A00183,Animal_183,PARROT,Budgie,M,10.2,2023-06-10T00:00:00,2023-07-04T00:00:00,transferred,East Side Rescue
+A00184,Animal_184,ferret,Mixed,M,3.3,2023-02-10T00:00:00,2023-03-07T00:00:00,euthanized,Riverfront Animal Care
+A00185,Animal_185,dog,German Shepherd,F,3.0,2023-01-23T00:00:00,2023-02-03T00:00:00,transferred,Riverfront Animal Care
+A00186,Animal_186,cat,Domestic Longhair,F,6.1,2023-02-14T00:00:00,2023-04-28T00:00:00,transferred,Riverfront Animal Care
+A00187,Animal_187,cat,Domestic Shorthair,Unknown,6.6,2023-09-28T00:00:00,2023-10-08T00:00:00,returned,Riverfront Animal Care
+A00188,Animal_188,dog,Shepherd Mix,F,0.5,2023-12-28T00:00:00,2024-01-07T00:00:00,returned,Riverfront Animal Care
+A00189,Animal_189,dog,Labrador Retriever,F,2.4,2023-02-05T00:00:00,2023-02-23T00:00:00,transferred,West Side Humane
+A00190,Animal_190,dog,Husky Mix,Unknown,9.7,2023-03-17T00:00:00,2023-04-18T00:00:00,adopted,West Side Humane
+A00191,Animal_191,dog,Pit Mix,Unknown,11.1,2023-05-07T00:00:00,2023-07-17T00:00:00,adopted,Downtown Shelter
+A00192,Animal_192,ferret,Albino,Unknown,4.5,2023-01-31T00:00:00,2023-03-18T00:00:00,adopted,Riverfront Animal Care
+A00193,,cat,Tuxedo,M,7.8,2023-12-11T00:00:00,2024-02-28T00:00:00,adopted,Downtown Shelter
+A00194,Animal_194,parrot,Budgie,M,11.1,2023-05-13T00:00:00,2023-07-03T00:00:00,adopted,West Side Humane
+A00195,Animal_195,dog,Yorkshire Terrier,Unknown,2.1,2023-11-05T00:00:00,2023-12-26T00:00:00,transferred,Riverfront Animal Care
+A00196,Animal_196,cat,Domestic Mediumhair,M,13.4,2023-08-17T00:00:00,2023-09-13T00:00:00,adopted,Riverfront Animal Care
+A00197,,other,Mixed,F,12.0,2023-04-08T00:00:00,2023-06-17T00:00:00,transferred,East Side Rescue
+A00198,Animal_198,other,Mixed,M,14.7,2023-05-08T00:00:00,2023-05-26T00:00:00,adopted,Downtown Shelter
+A00199,Animal_199,ferret,Mixed,Unknown,9.6,2023-10-16T00:00:00,,,East Side Rescue
+A00200,Animal_200,dog,Husky Mix,F,3.5,2023-08-17T00:00:00,2023-10-02T00:00:00,euthanized,Downtown Shelter
